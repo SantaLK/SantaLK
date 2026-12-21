@@ -106,6 +106,34 @@ const ishanga = {
       <img src="https://img.shields.io/badge/Live-161B22?style=flat-square&logo=vercel&logoColor=3FB950" alt="Live" />
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://anuraworldtrading.lk/">
+        <img src="./assets/projects/anura-world.svg" alt="Anura World Trading Preview" width="100%" />
+      </a>
+      <br/><br/>
+      <strong>🌿 <a href="https://anuraworldtrading.lk/">Anura World Trading — Export Platform</a></strong>
+      <br/>
+      Global B2B &amp; wholesale trade catalog showcasing premium Ceylon spices, heritage grains, and export logistics.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=F0F6FC" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Tailwind-161B22?style=flat-square&logo=tailwindcss&logoColor=58A6FF" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Live-161B22?style=flat-square&logo=vercel&logoColor=3FB950" alt="Live" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://queennails.lk/">
+        <img src="./assets/projects/queen-nails.svg" alt="Queen Nails Booking Platform Preview" width="100%" />
+      </a>
+      <br/><br/>
+      <strong>💅 <a href="https://queennails.lk/">Queen Nails — Salon Booking Platform</a></strong>
+      <br/>
+      Modern nail studio web platform with online appointment scheduling, service menus, and instant slot confirmation.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=58A6FF" alt="PHP" />
+      <img src="https://img.shields.io/badge/Tailwind-161B22?style=flat-square&logo=tailwindcss&logoColor=A78BFA" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Live-161B22?style=flat-square&logo=vercel&logoColor=3FB950" alt="Live" />
+    </td>
+  </tr>
 </table>
 
 <div align="center">
@@ -113,9 +141,7 @@ const ishanga = {
   <strong>More Live Productions:</strong>&nbsp;
   <a href="https://santechit.net"><img src="https://img.shields.io/badge/SantechIT-161B22?style=flat-square&logo=googlechrome&logoColor=58A6FF" alt="SantechIT" /></a>
   <a href="https://gempire.lk/"><img src="https://img.shields.io/badge/Gempire.lk-161B22?style=flat-square&logo=googlechrome&logoColor=A78BFA" alt="Gempire" /></a>
-  <a href="https://anuraworldtrading.lk/"><img src="https://img.shields.io/badge/Anura_World_Trading-161B22?style=flat-square&logo=googlechrome&logoColor=58A6FF" alt="Anura World Trading" /></a>
-  <a href="https://naillounge.lk/"><img src="https://img.shields.io/badge/Nail_Lounge-161B22?style=flat-square&logo=googlechrome&logoColor=A78BFA" alt="Nail Lounge" /></a>
-  <a href="https://queennails.lk/"><img src="https://img.shields.io/badge/Queen_Nails-161B22?style=flat-square&logo=googlechrome&logoColor=58A6FF" alt="Queen Nails" /></a>
+  <a href="https://naillounge.lk/"><img src="https://img.shields.io/badge/Nail_Lounge-161B22?style=flat-square&logo=googlechrome&logoColor=58A6FF" alt="Nail Lounge" /></a>
 </div>
 
 <br/>
@@ -159,32 +185,35 @@ const ishanga = {
 
 ### GitHub Analytics &amp; Activity
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SantaLK&show_icons=true&bg_color=0D1117&title_color=58A6FF&icon_color=A78BFA&text_color=F0F6FC&border_color=30363D&border_radius=12" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SantaLK&layout=compact&bg_color=0D1117&title_color=58A6FF&text_color=F0F6FC&border_color=30363D&border_radius=12" height="175" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SantaLK&background=0D1117&border=30363D&border_radius=12&stroke=21262D&ring=58A6FF&fire=A78BFA&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" height="175" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SantaLK&bg_color=0D1117&color=8B949E&line=58A6FF&point=A78BFA&area=true&area_color=58A6FF&border_color=30363D&radius=12&custom_title=Contribution%20Activity" width="100%" alt="GitHub Activity Graph" />
-</div>
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SantaLK/SantaLK/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SantaLK/SantaLK/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/SantaLK/SantaLK/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-</div>
+<table>
+  <tr>
+    <td width="54%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=SantaLK&show_icons=true&bg_color=0D1117&title_color=58A6FF&icon_color=A78BFA&text_color=F0F6FC&border_color=30363D&border_radius=12" width="100%" alt="GitHub Stats" />
+    </td>
+    <td width="46%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SantaLK&layout=compact&bg_color=0D1117&title_color=58A6FF&text_color=F0F6FC&border_color=30363D&border_radius=12" width="100%" alt="Top Languages" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://streak-stats.demolab.com?user=SantaLK&background=0D1117&border=30363D&border_radius=12&stroke=21262D&ring=58A6FF&fire=A78BFA&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" height="170" alt="GitHub Streak" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://raw.githubusercontent.com/SantaLK/SantaLK/output/github-activity-graph.svg" width="100%" alt="Contribution Activity Graph" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SantaLK/SantaLK/output/github-contribution-grid-snake-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SantaLK/SantaLK/output/github-contribution-grid-snake.svg" />
+        <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/SantaLK/SantaLK/output/github-contribution-grid-snake-dark.svg" width="100%" />
+      </picture>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
