@@ -1,0 +1,64 @@
+<svg width="1200" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1200" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#111622"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+
+    <linearGradient id="waveLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#58A6FF" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#58A6FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="waveFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="fClip">
+      <rect x="0.5" y="0.5" width="1199" height="119" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .f-text {
+      font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+      font-size: 13px;
+      fill: #8B949E;
+      letter-spacing: 0.04em;
+    }
+    .f-accent {
+      fill: #F0F6FC;
+      font-weight: 600;
+    }
+    @keyframes dashMove {
+      0% { stroke-dashoffset: 240; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .pulse-path {
+      stroke-dasharray: 120 120;
+      animation: dashMove 6s linear infinite;
+    }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="120" fill="url(#fBg)"/>
+
+    <!-- Subtle animated wave -->
+    <path d="M0 78 C 220 42, 380 104, 600 70 C 820 36, 980 96, 1200 62 L 1200 120 L 0 120 Z" fill="url(#waveFill)"/>
+    <path d="M0 78 C 220 42, 380 104, 600 70 C 820 36, 980 96, 1200 62" stroke="url(#waveLine)" stroke-width="1.6" fill="none"/>
+    <path d="M0 78 C 220 42, 380 104, 600 70 C 820 36, 980 96, 1200 62" stroke="#F0F6FC" stroke-opacity="0.45" stroke-width="1.6" fill="none" class="pulse-path"/>
+
+    <!-- Minimal Footer Label -->
+    <text x="600" y="54" text-anchor="middle" class="f-text">
+      <tspan class="f-accent">Ishanga Mallawaarachchi</tspan>
+      <tspan>  ·  Founder @ SantechIT  ·  Sri Lanka</tspan>
+    </text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="118.5" rx="14" stroke="#30363D" stroke-width="1.2"/>
+</svg>
