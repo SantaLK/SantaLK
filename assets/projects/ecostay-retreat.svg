@@ -1,0 +1,81 @@
+<svg width="560" height="315" viewBox="0 0 560 315" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ecoBg" x1="0" y1="0" x2="560" y2="315" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1218"/>
+      <stop offset="100%" stop-color="#0F1724"/>
+    </linearGradient>
+    <radialGradient id="ecoGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#58A6FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="phoneCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A2C3B"/>
+      <stop offset="100%" stop-color="#132229"/>
+    </linearGradient>
+    <clipPath id="ecoClip">
+      <rect x="0.5" y="0.5" width="559" height="314" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#ecoClip)">
+    <rect width="560" height="315" fill="url(#ecoBg)"/>
+    <ellipse cx="385" cy="160" rx="190" ry="150" fill="url(#ecoGlow)"/>
+
+    <!-- Left Feature Description Panel -->
+    <rect x="28" y="34" width="110" height="24" rx="12" fill="#161B22" stroke="#30363D"/>
+    <circle cx="42" cy="46" r="3.5" fill="#3FB950"/>
+    <text x="52" y="50" class="mono" font-size="9.5" fill="#3FB950">ANDROID APP</text>
+
+    <text x="28" y="96" class="sans" font-size="24" font-weight="800" fill="#F0F6FC">EcoStay</text>
+    <text x="28" y="124" class="sans" font-size="24" font-weight="800" fill="#58A6FF">Retreat</text>
+
+    <text x="28" y="156" class="sans" font-size="11.5" fill="#8B949E">Nature-first hospitality app with</text>
+    <text x="28" y="174" class="sans" font-size="11.5" fill="#8B949E">instant cabin booking, eco-guides,</text>
+    <text x="28" y="192" class="sans" font-size="11.5" fill="#8B949E">and digital concierge services.</text>
+
+    <!-- Feature Chips -->
+    <rect x="28" y="216" width="102" height="26" rx="6" fill="#161B22" stroke="#21262D"/>
+    <text x="40" y="233" class="mono" font-size="9.5" fill="#C9D1D9">Cabin Booking</text>
+
+    <rect x="138" y="216" width="96" height="26" rx="6" fill="#161B22" stroke="#21262D"/>
+    <text x="150" y="233" class="mono" font-size="9.5" fill="#C9D1D9">Offline Maps</text>
+
+    <rect x="28" y="250" width="114" height="26" rx="6" fill="#161B22" stroke="#21262D"/>
+    <text x="40" y="267" class="mono" font-size="9.5" fill="#C9D1D9">Live Concierge</text>
+
+    <!-- Right Android Phone Frame -->
+    <rect x="318" y="20" width="186" height="276" rx="24" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+    <rect x="328" y="30" width="166" height="256" rx="16" fill="#0D1117"/>
+    <!-- Notch -->
+    <rect x="386" y="36" width="50" height="8" rx="4" fill="#21262D"/>
+
+    <!-- Mobile App Content -->
+    <text x="342" y="64" class="sans" font-size="11" font-weight="700" fill="#F0F6FC">Discover EcoStay</text>
+    <text x="458" y="64" class="mono" font-size="9" fill="#58A6FF">4.9 ★</text>
+
+    <!-- Eco Cabin Card -->
+    <rect x="340" y="76" width="142" height="104" rx="10" fill="url(#phoneCard)" stroke="#30363D"/>
+    <!-- Minimal Mountain / Tree Silhouette -->
+    <path d="M340 142 L374 110 L402 136 L432 104 L482 142 L482 180 L340 180 Z" fill="#0D1117" fill-opacity="0.55"/>
+    <circle cx="456" cy="96" r="10" fill="#58A6FF" fill-opacity="0.3"/>
+    <text x="350" y="158" class="sans" font-size="11" font-weight="700" fill="#F0F6FC">Forest Canopy Villa</text>
+    <text x="350" y="172" class="mono" font-size="9" fill="#3FB950">Ella, Sri Lanka · $95</text>
+
+    <!-- Amenities Row -->
+    <rect x="340" y="190" width="66" height="24" rx="6" fill="#161B22" stroke="#21262D"/>
+    <text x="373" y="205.5" text-anchor="middle" class="mono" font-size="8.5" fill="#8B949E">Solar Eco</text>
+    <rect x="414" y="190" width="68" height="24" rx="6" fill="#161B22" stroke="#21262D"/>
+    <text x="448" y="205.5" text-anchor="middle" class="mono" font-size="8.5" fill="#8B949E">Mountain</text>
+
+    <!-- Mobile Book CTA -->
+    <rect x="340" y="230" width="142" height="34" rx="8" fill="#58A6FF"/>
+    <text x="411" y="251" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#0D1117">Book Retreat</text>
+  </g>
+  <rect x="0.75" y="0.75" width="558.5" height="313.5" rx="12" stroke="#30363D" stroke-width="1.5"/>
+</svg>
