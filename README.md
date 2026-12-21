@@ -22,7 +22,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Building+software+that+solves+real-world+business+problems.;Full-Stack+Engineering+%C2%B7+AI+Automation+%C2%B7+System+Architecture;Founder+%40+SantechIT+%C2%B7+Based+in+Sri+Lanka" alt="Animated Introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=840&lines=Building+software+that+solves+real-world+business+problems.;Full-Stack+Engineering+%C2%B7+AI+Automation+%C2%B7+System+Architecture;Founder+%40+SantechIT+%C2%B7+Based+in+Sri+Lanka" alt="Animated Introduction" />
 </div>
 
 <br/>
@@ -47,66 +47,76 @@ const ishanga = {
 
 <br/>
 
-### Featured Projects
+### Featured Live Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://santechit.net">
-        <img src="./assets/projects/santech-dms.svg" alt="Santech DMS Preview" width="100%" />
+      <a href="https://gymmanagement.santechit.net/owner">
+        <img src="./assets/projects/santagym.svg" alt="SantaGym SaaS Preview" width="100%" />
       </a>
       <br/><br/>
-      <strong>📦 <a href="https://santechit.net">Santech DMS</a></strong>
+      <strong>🏋️ <a href="https://gymmanagement.santechit.net/owner">SantaGym — Gym Management SaaS</a></strong>
       <br/>
-      Multi-brand distributor management system streamlining orders, inventory, and logistics operations.
+      Full-stack gym management platform with QR member check-ins, automated renewals, and membership POS.
       <br/><br/>
-      <img src="https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=58A6FF" alt="PHP" />
-      <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=58A6FF" alt="MySQL" />
-      <img src="https://img.shields.io/badge/Tailwind-161B22?style=flat-square&logo=tailwindcss&logoColor=A78BFA" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=58A6FF" alt="React" />
+      <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=58A6FF" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Live-161B22?style=flat-square&logo=vercel&logoColor=3FB950" alt="Live" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://santechit.net">
-        <img src="./assets/projects/pos-system.svg" alt="POS System Preview" width="100%" />
+      <a href="https://caseprint.santechit.net/">
+        <img src="./assets/projects/caseprint.svg" alt="CasePrint Studio Preview" width="100%" />
       </a>
       <br/><br/>
-      <strong>🛒 <a href="https://santechit.net">POS System</a></strong>
+      <strong>🎨 <a href="https://caseprint.santechit.net/">CasePrint — Phone Cover Designer</a></strong>
       <br/>
-      Retail billing and inventory management suite with fast barcode checkout and real-time stock sync.
+      Interactive browser-based phone cover insert designer with live artwork placement and print-ready cutlines.
       <br/><br/>
-      <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=58A6FF" alt="Node.js" />
-      <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=58A6FF" alt="React" />
-      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=A78BFA" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=58A6FF" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Tailwind-161B22?style=flat-square&logo=tailwindcss&logoColor=A78BFA" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Live-161B22?style=flat-square&logo=vercel&logoColor=3FB950" alt="Live" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/SantaLK/Oceanview">
-        <img src="./assets/projects/ocean-view-resort.svg" alt="Ocean View Resort Preview" width="100%" />
+      <a href="https://srilankantaxcalculator.santechit.net/calculator.html">
+        <img src="./assets/projects/sltaxes.svg" alt="SLtaxes Calculator Portal Preview" width="100%" />
       </a>
       <br/><br/>
-      <strong>🏨 <a href="https://github.com/SantaLK/Oceanview">Ocean View Resort</a></strong>
+      <strong>📊 <a href="https://srilankantaxcalculator.santechit.net/calculator.html">SLtaxes — Sri Lankan Tax Calculator</a></strong>
       <br/>
-      Hotel reservation and billing platform with room availability tracking and automated invoicing.
+      Real-time Sri Lankan APIT and annual income tax calculation portal backed by a fast Python API.
       <br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=F0F6FC" alt="Next.js" />
-      <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=58A6FF" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=A78BFA" alt="MySQL" />
+      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=58A6FF" alt="Python" />
+      <img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=A78BFA" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Live-161B22?style=flat-square&logo=vercel&logoColor=3FB950" alt="Live" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://santechit.net">
-        <img src="./assets/projects/ecostay-retreat.svg" alt="EcoStay Retreat Preview" width="100%" />
+      <a href="https://museummaho.com/">
+        <img src="./assets/projects/museum-academy.svg" alt="Museum Academy Portal Preview" width="100%" />
       </a>
       <br/><br/>
-      <strong>📱 <a href="https://santechit.net">EcoStay Retreat</a></strong>
+      <strong>🏛️ <a href="https://museummaho.com/">Museum Academy — Education Portal</a></strong>
       <br/>
-      Android-based hospitality application for eco-cabin booking, offline trail guides, and guest services.
+      Modern educational platform and digital archive featuring structured programs and fast indexed search.
       <br/><br/>
-      <img src="https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=58A6FF" alt="Android" />
-      <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=58A6FF" alt="Java" />
-      <img src="https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase&logoColor=A78BFA" alt="Firebase" />
+      <img src="https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=F0F6FC" alt="Next.js" />
+      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=58A6FF" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Live-161B22?style=flat-square&logo=vercel&logoColor=3FB950" alt="Live" />
     </td>
   </tr>
 </table>
+
+<div align="center">
+  <br/>
+  <strong>More Live Productions:</strong>&nbsp;
+  <a href="https://santechit.net"><img src="https://img.shields.io/badge/SantechIT-161B22?style=flat-square&logo=googlechrome&logoColor=58A6FF" alt="SantechIT" /></a>
+  <a href="https://gempire.lk/"><img src="https://img.shields.io/badge/Gempire.lk-161B22?style=flat-square&logo=googlechrome&logoColor=A78BFA" alt="Gempire" /></a>
+  <a href="https://anuraworldtrading.lk/"><img src="https://img.shields.io/badge/Anura_World_Trading-161B22?style=flat-square&logo=googlechrome&logoColor=58A6FF" alt="Anura World Trading" /></a>
+  <a href="https://naillounge.lk/"><img src="https://img.shields.io/badge/Nail_Lounge-161B22?style=flat-square&logo=googlechrome&logoColor=A78BFA" alt="Nail Lounge" /></a>
+  <a href="https://queennails.lk/"><img src="https://img.shields.io/badge/Queen_Nails-161B22?style=flat-square&logo=googlechrome&logoColor=58A6FF" alt="Queen Nails" /></a>
+</div>
 
 <br/>
 
