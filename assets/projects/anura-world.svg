@@ -1,0 +1,76 @@
+<svg width="560" height="315" viewBox="0 0 560 315" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="awBg" x1="0" y1="0" x2="560" y2="315" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1018"/>
+      <stop offset="100%" stop-color="#0E141F"/>
+    </linearGradient>
+    <radialGradient id="awGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="awClip">
+      <rect x="0.5" y="0.5" width="559" height="314" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#awClip)">
+    <rect width="560" height="315" fill="url(#awBg)"/>
+
+    <!-- Top Navbar -->
+    <rect x="0" y="0" width="560" height="42" fill="#101520"/>
+    <line x1="0" y1="42" x2="560" y2="42" stroke="#21262D"/>
+    <rect x="18" y="11" width="20" height="20" rx="5" fill="#58A6FF"/>
+    <text x="28" y="25" text-anchor="middle" class="sans" font-size="11" font-weight="800" fill="#0D1117">A</text>
+    <text x="46" y="25.5" class="sans" font-size="12.5" font-weight="700" fill="#F0F6FC">Anura World Trading</text>
+    <text x="304" y="25" class="sans" font-size="10" fill="#8B949E">Products</text>
+    <text x="364" y="25" class="sans" font-size="10" fill="#8B949E">Exports</text>
+    <rect x="444" y="10" width="98" height="22" rx="6" fill="#58A6FF"/>
+    <text x="493" y="24.5" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#0D1117">Request Quote</text>
+
+    <!-- Hero Banner -->
+    <rect x="18" y="54" width="524" height="122" rx="10" fill="#161B22" stroke="#21262D"/>
+    <ellipse cx="450" cy="110" rx="125" ry="70" fill="url(#awGlow)"/>
+
+    <rect x="34" y="68" width="144" height="20" rx="10" fill="#0D1117" stroke="#30363D"/>
+    <circle cx="46" cy="78" r="3" fill="#3FB950"/>
+    <text x="56" y="81.5" class="mono" font-size="8.5" fill="#3FB950">ANURAWORLDTRADING.LK</text>
+
+    <text x="34" y="112" class="sans" font-size="19" font-weight="800" fill="#F0F6FC">Premium Ceylon Staples</text>
+    <text x="34" y="132" class="sans" font-size="11" fill="#8B949E">Global B2B &amp; wholesale trade catalog for authentic</text>
+    <text x="34" y="148" class="sans" font-size="11" fill="#8B949E">Sri Lankan spices, grains, and export commodities.</text>
+
+    <!-- Export Metrics Pill -->
+    <rect x="386" y="76" width="138" height="78" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <text x="400" y="96" class="mono" font-size="9" fill="#8B949E">EXPORT CATALOG</text>
+    <text x="400" y="122" class="sans" font-size="20" font-weight="800" fill="#58A6FF">100% Pure</text>
+    <text x="400" y="140" class="mono" font-size="9" fill="#3FB950">Direct from Sri Lanka</text>
+
+    <!-- Bottom 3 Product Category Cards -->
+    <rect x="18" y="190" width="166" height="108" rx="8" fill="#161B22" stroke="#21262D"/>
+    <rect x="30" y="202" width="142" height="38" rx="6" fill="#0D1117"/>
+    <rect x="40" y="213" width="56" height="7" rx="3.5" fill="#58A6FF" fill-opacity="0.45"/>
+    <rect x="40" y="225" width="90" height="5" rx="2.5" fill="#30363D"/>
+    <text x="30" y="260" class="sans" font-size="11" font-weight="700" fill="#F0F6FC">Ceylon Spices</text>
+    <text x="30" y="278" class="mono" font-size="9" fill="#8B949E">Cinnamon · Pepper · Cloves</text>
+
+    <rect x="197" y="190" width="166" height="108" rx="8" fill="#161B22" stroke="#21262D"/>
+    <rect x="209" y="202" width="142" height="38" rx="6" fill="#0D1117"/>
+    <rect x="219" y="213" width="64" height="7" rx="3.5" fill="#A78BFA" fill-opacity="0.45"/>
+    <rect x="219" y="225" width="84" height="5" rx="2.5" fill="#30363D"/>
+    <text x="209" y="260" class="sans" font-size="11" font-weight="700" fill="#F0F6FC">Heritage Grains</text>
+    <text x="209" y="278" class="mono" font-size="9" fill="#8B949E">Red Rice · Coconut Flour</text>
+
+    <rect x="376" y="190" width="166" height="108" rx="8" fill="#161B22" stroke="#21262D"/>
+    <rect x="388" y="202" width="142" height="38" rx="6" fill="#0D1117"/>
+    <rect x="398" y="213" width="48" height="7" rx="3.5" fill="#3FB950" fill-opacity="0.45"/>
+    <rect x="398" y="225" width="96" height="5" rx="2.5" fill="#30363D"/>
+    <text x="388" y="260" class="sans" font-size="11" font-weight="700" fill="#F0F6FC">Bulk Logistics</text>
+    <text x="388" y="278" class="mono" font-size="9" fill="#8B949E">Wholesale · Global Ship</text>
+  </g>
+  <rect x="0.75" y="0.75" width="558.5" height="313.5" rx="12" stroke="#30363D" stroke-width="1.5"/>
+</svg>
