@@ -1,0 +1,60 @@
+<svg width="1000" height="290" viewBox="0 0 1000 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="agBg" x1="0" y1="0" x2="1000" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1018"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="agLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58A6FF"/>
+      <stop offset="60%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="agArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0.01"/>
+    </linearGradient>
+    <clipPath id="agClip">
+      <rect x="0.5" y="0.5" width="999" height="289" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#agClip)">
+    <rect width="1000" height="290" fill="url(#agBg)"/>
+
+    <!-- Header -->
+    <text x="28" y="34" class="sans" font-size="16" font-weight="700" fill="#F0F6FC">Contribution Activity</text>
+    <text x="28" y="54" class="mono" font-size="11" fill="#8B949E">@SantaLK · Last 30 Days</text>
+
+    <!-- Summary Pills -->
+    <rect x="610" y="20" width="122" height="32" rx="8" fill="#161B22" stroke="#21262D"/>
+    <text x="624" y="40" class="mono" font-size="11" fill="#8B949E">30d:</text>
+    <text x="658" y="40" class="mono" font-size="12" font-weight="700" fill="#58A6FF">359</text>
+
+    <rect x="742" y="20" width="112" height="32" rx="8" fill="#161B22" stroke="#21262D"/>
+    <text x="756" y="40" class="mono" font-size="11" fill="#8B949E">Active:</text>
+    <text x="808" y="40" class="mono" font-size="12" font-weight="700" fill="#3FB950">17d</text>
+
+    <rect x="864" y="20" width="108" height="32" rx="8" fill="#161B22" stroke="#21262D"/>
+    <text x="878" y="40" class="mono" font-size="11" fill="#8B949E">Peak:</text>
+    <text x="920" y="40" class="mono" font-size="12" font-weight="700" fill="#A78BFA">51</text>
+
+    <!-- Grid -->
+    <line x1="56" y1="246.0" x2="964" y2="246.0" stroke="#21262D" stroke-dasharray="3 4" stroke-width="1"/><text x="46" y="249.5" text-anchor="end" class="mono" font-size="10" fill="#8B949E">0</text><line x1="56" y1="204.0" x2="964" y2="204.0" stroke="#21262D" stroke-dasharray="3 4" stroke-width="1"/><text x="46" y="207.5" text-anchor="end" class="mono" font-size="10" fill="#8B949E">13</text><line x1="56" y1="162.0" x2="964" y2="162.0" stroke="#21262D" stroke-dasharray="3 4" stroke-width="1"/><text x="46" y="165.5" text-anchor="end" class="mono" font-size="10" fill="#8B949E">26</text><line x1="56" y1="120.0" x2="964" y2="120.0" stroke="#21262D" stroke-dasharray="3 4" stroke-width="1"/><text x="46" y="123.5" text-anchor="end" class="mono" font-size="10" fill="#8B949E">39</text><line x1="56" y1="78.0" x2="964" y2="78.0" stroke="#21262D" stroke-dasharray="3 4" stroke-width="1"/><text x="46" y="81.5" text-anchor="end" class="mono" font-size="10" fill="#8B949E">52</text>
+
+    <!-- Area & Smooth Line -->
+    <path d="M 56.0 139.4 C 71.7 139.4, 71.7 213.7, 87.3 213.7 C 103.0 213.7, 103.0 246.0, 118.6 246.0 C 134.3 246.0, 134.3 246.0, 149.9 246.0 C 165.6 246.0, 165.6 246.0, 181.2 246.0 C 196.9 246.0, 196.9 165.2, 212.6 165.2 C 228.2 165.2, 228.2 246.0, 243.9 246.0 C 259.5 246.0, 259.5 197.5, 275.2 197.5 C 290.8 197.5, 290.8 246.0, 306.5 246.0 C 322.1 246.0, 322.1 246.0, 337.8 246.0 C 353.4 246.0, 353.4 229.8, 369.1 229.8 C 384.8 229.8, 384.8 246.0, 400.4 246.0 C 416.1 246.0, 416.1 229.8, 431.7 229.8 C 447.4 229.8, 447.4 229.8, 463.0 229.8 C 478.7 229.8, 478.7 246.0, 494.3 246.0 C 510.0 246.0, 510.0 246.0, 525.7 246.0 C 541.3 246.0, 541.3 246.0, 557.0 246.0 C 572.6 246.0, 572.6 81.2, 588.3 81.2 C 603.9 81.2, 603.9 145.8, 619.6 145.8 C 635.2 145.8, 635.2 123.2, 650.9 123.2 C 666.6 123.2, 666.6 207.2, 682.2 207.2 C 697.9 207.2, 697.9 246.0, 713.5 246.0 C 729.2 246.0, 729.2 246.0, 744.8 246.0 C 760.5 246.0, 760.5 200.8, 776.1 200.8 C 791.8 200.8, 791.8 220.2, 807.4 220.2 C 823.1 220.2, 823.1 194.3, 838.8 194.3 C 854.4 194.3, 854.4 216.9, 870.1 216.9 C 885.7 216.9, 885.7 246.0, 901.4 246.0 C 917.0 246.0, 917.0 145.8, 932.7 145.8 C 948.3 145.8, 948.3 204.0, 964.0 204.0 L 964.0 246.0 L 56.0 246.0 Z" fill="url(#agArea)"/>
+    <path d="M 56.0 139.4 C 71.7 139.4, 71.7 213.7, 87.3 213.7 C 103.0 213.7, 103.0 246.0, 118.6 246.0 C 134.3 246.0, 134.3 246.0, 149.9 246.0 C 165.6 246.0, 165.6 246.0, 181.2 246.0 C 196.9 246.0, 196.9 165.2, 212.6 165.2 C 228.2 165.2, 228.2 246.0, 243.9 246.0 C 259.5 246.0, 259.5 197.5, 275.2 197.5 C 290.8 197.5, 290.8 246.0, 306.5 246.0 C 322.1 246.0, 322.1 246.0, 337.8 246.0 C 353.4 246.0, 353.4 229.8, 369.1 229.8 C 384.8 229.8, 384.8 246.0, 400.4 246.0 C 416.1 246.0, 416.1 229.8, 431.7 229.8 C 447.4 229.8, 447.4 229.8, 463.0 229.8 C 478.7 229.8, 478.7 246.0, 494.3 246.0 C 510.0 246.0, 510.0 246.0, 525.7 246.0 C 541.3 246.0, 541.3 246.0, 557.0 246.0 C 572.6 246.0, 572.6 81.2, 588.3 81.2 C 603.9 81.2, 603.9 145.8, 619.6 145.8 C 635.2 145.8, 635.2 123.2, 650.9 123.2 C 666.6 123.2, 666.6 207.2, 682.2 207.2 C 697.9 207.2, 697.9 246.0, 713.5 246.0 C 729.2 246.0, 729.2 246.0, 744.8 246.0 C 760.5 246.0, 760.5 200.8, 776.1 200.8 C 791.8 200.8, 791.8 220.2, 807.4 220.2 C 823.1 220.2, 823.1 194.3, 838.8 194.3 C 854.4 194.3, 854.4 216.9, 870.1 216.9 C 885.7 216.9, 885.7 246.0, 901.4 246.0 C 917.0 246.0, 917.0 145.8, 932.7 145.8 C 948.3 145.8, 948.3 204.0, 964.0 204.0" stroke="url(#agLine)" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+
+    <!-- Data Points -->
+    <circle cx="56.0" cy="139.4" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="87.3" cy="213.7" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="212.6" cy="165.2" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="275.2" cy="197.5" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="369.1" cy="229.8" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="431.7" cy="229.8" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="463.0" cy="229.8" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="588.3" cy="81.2" r="5.5" fill="#A78BFA" stroke="#0D1117" stroke-width="2"/><circle cx="619.6" cy="145.8" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="650.9" cy="123.2" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="682.2" cy="207.2" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="776.1" cy="200.8" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="807.4" cy="220.2" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="838.8" cy="194.3" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="870.1" cy="216.9" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="932.7" cy="145.8" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/><circle cx="964.0" cy="204.0" r="3" fill="#58A6FF" stroke="#0D1117" stroke-width="1.2"/>
+
+    <!-- X Axis Labels -->
+    <text x="56.0" y="274" text-anchor="middle" class="mono" font-size="10" fill="#8B949E">Nov 27</text><text x="212.6" y="274" text-anchor="middle" class="mono" font-size="10" fill="#8B949E">Dec 02</text><text x="369.1" y="274" text-anchor="middle" class="mono" font-size="10" fill="#8B949E">Dec 07</text><text x="525.7" y="274" text-anchor="middle" class="mono" font-size="10" fill="#8B949E">Dec 12</text><text x="682.2" y="274" text-anchor="middle" class="mono" font-size="10" fill="#8B949E">Dec 17</text><text x="838.8" y="274" text-anchor="middle" class="mono" font-size="10" fill="#8B949E">Dec 22</text><text x="964.0" y="274" text-anchor="middle" class="mono" font-size="10" fill="#8B949E">Dec 26</text>
+  </g>
+  <rect x="0.75" y="0.75" width="998.5" height="288.5" rx="12" stroke="#30363D" stroke-width="1.5"/>
+</svg>
